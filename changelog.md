@@ -1,3 +1,14 @@
+## 3.5 - 29.10.2026
+- Added engine font variant to the "Equipment icons in mission names" localization addon.
+- Brought back "Equipment+stages in mission names" in case some people prefer that.
+
+
+
+## 3.4 - 23.10.2026
+- Added "Equipment icons in mission names" in three color variants: Colored (Blue & Red), Greyscale (Dark Grey & White), Whiteout (White). More info in the localization addons section of the readme. Credit: [@altshadow69](https://github.com/altshadow69/apb-minimized)
+
+
+
 ## 3.3 - 30.09.2026
 - Fixed weapon stats localization addon showing wrong drop off range since the previous release.
 
